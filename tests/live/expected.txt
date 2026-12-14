@@ -1,0 +1,4 @@
+ping=true
+bulk_errors=false count=2
+hits=1
+top=Slang Guide
